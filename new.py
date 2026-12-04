@@ -1,2 +1,5 @@
-print("I am learning about Git and Github!")
-print('I have made a commit now:')
+name = input("What is your name? ")
+
+print(f"Hello {name}, welcome to Git!")
+
+print("I am learning GitHub.")
